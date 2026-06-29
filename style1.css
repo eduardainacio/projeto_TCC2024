@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.botao{
+    border: solid 1px #543C6B;
+    padding: 10px;
+    border-radius: 20px;
+    color: #543C6B;
+    background-color: transparent;
+    transition: background-color 0.5s ease, color 0.5s ease, transform 0.5s ease;
+}
+.botao:hover{
+    background-color: #543C6B;
+    color: white;
+    transform: scale(1.2)
+}
+
+.container2 {
+    max-width: 800px; /* Largura máxima do container */
+    margin: 0 auto; /* Centraliza o container */
+    padding: 20px; /* Espaçamento interno */
+    background-color: #DED2F8; /* Cor de fundo clara */
+    border: 1px solid #DED2F8; /* Borda sutil */
+    border-radius: 8px; /* Cantos arredondados */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+.container2 h3 {
+    font-size: 24px; /* Tamanho da fonte do título */
+    color: #333; /* Cor do texto do título */
+    margin-bottom: 15px; /* Espaçamento abaixo do título */
+}
+
+.container2 p {
+    font-size: 16px; /* Tamanho da fonte do parágrafo */
+    line-height: 1.6; /* Espaçamento entre linhas */
+    color: #555; /* Cor do texto do parágrafo */
+}
+
+
+
+p {
+    color: #666;
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+h1 {
+    color: #543C6B;
+}
+h2 {
+    color: #543C6B;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #DED2F8; /* cor de fundo similar à imagem */
+}
+
+section .header {
+    width: 100%;
+    height: 100vh;
+    background-color: #DED2F8;
+    position: relative;
+    overflow: hidden;
+}
+
+section .wave{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: url(image/wave.png);
+    background-size: 1000px 100px;
+}
+section .wave.wave1{
+    animation: animate 30s linear infinite;
+    z-index: 1000;
+    opacity: 1;
+    animation-delay: 0s;
+    bottom: 0;
+}
+section .wave.wave2{
+    animation: animate2 15s linear infinite;
+    z-index: 999;
+    opacity: 0.5;
+    animation-delay: -5s;
+    bottom: 10px;
+}
+section .wave.wave3{
+    animation: animate 30s linear infinite;
+    z-index: 998;
+    opacity: 0.2;
+    animation-delay: -2s;
+    bottom: 15;
+}
+section .wave.wave4{
+    animation: animate2 10s linear infinite;
+    z-index: 997;
+    opacity: 0.7;
+    animation-delay: 0s;
+    bottom: 20px;
+}
+@keyframes animate{
+    0%{
+        background-position-x: 0;
+    }
+    100%{
+        background-position-x: 1000px;
+    }
+}
+@keyframes animate2{
+    0%{
+        background-position-x: 0;
+    }
+    100%{
+        background-position-x: -1000px;
+    }
+}
+
+
+
+
+
+
+
+.cabecalho-logo{
+    height: 70px;
+}
+
+.cabecalho-menu {
+    display: flex;
+    gap: 32px;
+}
+
+
+.cabecalho-menu-item {
+    text-decoration: none;
+    color: #56505C;
+    font-size: 18px;
+}
+
+.cabecalho-menu-item img {
+    font-size: 24px;
+    color: #000;
+    transition: color 0.3s;
+}
+
+.cabecalho {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 24px;
+}
+
+
+.container_text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: transparent;
+    padding: 20px;
+
+}
+
+.text {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.image {
+    flex-shrink: 0;
+}
+
+.image img {
+    max-width: 300px;
+    border-radius: 8px;
+    margin-left: 20px;
+}
+
+        .intro-section, .services-section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .service-box {
+            display: inline-block;
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #e3dcf2;
+            background-color: #e3dcf2;
+            border-radius: 5px;
+            width: 250px;
+        }
+
+        .rodape {
+            padding: 32px;
+            background-color:  #DED2F8;
+        }
+    
+        .rodape img{
+            height: 48px;
+            display: flex;
+            margin: 0 auto;
+        }
+    
+        .rodape p{
+            margin: 0 auto;
+            font-size: 12px;
+        }

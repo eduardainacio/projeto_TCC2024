@@ -1,0 +1,363 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #DED2F8; /* cor de fundo similar à imagem */
+}
+
+section .header {
+    width: 100%;
+    height: 60vh;
+    background-color: #DED2F8;
+    position: relative;
+    overflow: hidden;
+}
+
+section .wave{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: url(image/wave.png);
+    background-size: 1000px 100px;
+}
+section .wave.wave1{
+    animation: animate 30s linear infinite;
+    z-index: 1000;
+    opacity: 1;
+    animation-delay: 0s;
+    bottom: 0;
+}
+section .wave.wave2{
+    animation: animate2 15s linear infinite;
+    z-index: 999;
+    opacity: 0.5;
+    animation-delay: -5s;
+    bottom: 10px;
+}
+section .wave.wave3{
+    animation: animate 30s linear infinite;
+    z-index: 998;
+    opacity: 0.2;
+    animation-delay: -2s;
+    bottom: 15;
+}
+section .wave.wave4{
+    animation: animate2 10s linear infinite;
+    z-index: 997;
+    opacity: 0.7;
+    animation-delay: 0s;
+    bottom: 20px;
+}
+@keyframes animate{
+    0%{
+        background-position-x: 0;
+    }
+    100%{
+        background-position-x: 1000px;
+    }
+}
+@keyframes animate2{
+    0%{
+        background-position-x: 0;
+    }
+    100%{
+        background-position-x: -1000px;
+    }
+}
+
+
+
+.header h1{
+    width: 100%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 50%;
+    font-size: 8vmin;
+    text-align: center;
+}
+.header p{
+    width: 100%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 60%;
+    font-size: 8vmin;
+    text-align: center;
+}
+
+
+
+.cabecalho-logo{
+    height: 70px;
+}
+
+.cabecalho-menu {
+    display: flex;
+    gap: 32px;
+}
+
+
+.cabecalho-menu-item {
+    text-decoration: none;
+    color: #56505C;
+    font-size: 18px;
+}
+
+.cabecalho-menu-item img {
+    font-size: 24px;
+    color: #000;
+    transition: color 0.3s;
+}
+
+.cabecalho {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 24px;
+}
+
+.contact {
+    text-align: center;
+    padding: 50px 0;
+    background-color: #DED2F8;
+}
+
+.contact h1 {
+    font-size: 46px;
+    color: #543C6B;
+}
+
+.contact p {
+    font-size: 18px;
+    color: #56505C;
+    margin-top: 10px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+p {
+    text-align: center;
+    color: #666;
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+.conteudo{
+  padding: 30px 35px;
+  margin-top: 50px;
+  text-align: justify;
+  line-height: 2em;
+  letter-spacing: 0.5px;
+}
+
+.secao4 {
+    margin: 0;
+    font-family: Helvetica, sans-serif;
+}
+
+.secao4-div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+    text-align: center;
+}
+
+.secao4-div-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: calc(100% / 3 - 60px);
+    margin: 10px;
+    padding: 20px;
+    box-shadow: 2px 2px 16px 0px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    background-color: white;
+    transition: all 0.5s ease;
+}
+
+.secao4-div-card:hover {
+    transform: scale(1.1);
+    z-index: 1;
+}
+
+.secao4-div-card img {
+    width: 35%;
+    height: auto;
+}
+
+.secao4-div-card h3 {
+    margin-bottom: 0px;
+}
+
+
+.container_text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: transparent;
+    padding: 20px;
+
+}
+
+.text {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.image {
+    flex-shrink: 0;
+}
+
+.image img {
+    max-width: 300px;
+    border-radius: 8px;
+    margin-left: 20px;
+}
+
+/* Estilos para dispositivos móveis */
+@media (max-width: 768px) {
+    .secao4-div-card {
+        width: 100%;
+    }
+}
+
+.list-view {
+    width: 80%;
+    padding: 10px;
+    margin: 0 auto;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 2px rgba(0,0,0,0.1);
+  }
+
+#list1 {
+    background-color: #F29BE4;
+}
+#list2 {
+    background-color: #9BCAF2;
+    color: white;
+}
+#list3 {
+    background-color: #BBD98F;
+    color: white;
+}
+#list4 {
+    background-color: #FAD24F;
+    color: white;
+}
+  
+  .list-view h3 {
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 5px;
+  }
+
+  .list-view p {
+    color: #ffffff; 
+  }
+  
+  /* Responsive columns - one column layout (vertical) on small screens */
+  @media screen and (max-width: 600px) {
+    .column {
+      width: 100%;
+      display: block;
+      margin-bottom: 20px;
+    }
+  }
+
+
+/* Estilo do Rodapé */
+.rodape {
+    padding: 32px;
+    background-color:  #DED2F8;
+}
+
+.rodape img{
+    height: 48px;
+    display: flex;
+    margin: 0 auto;
+}
+
+.rodape p{
+    margin: 0 auto;
+    font-size: 12px;
+}
+
+/* --- Responsividade --- */
+
+/* Estilos para telas médias (tablets) */
+@media (max-width: 1024px) {
+.contact-us, .map-container {
+    max-width: 100%; /* Reduz a largura máxima */
+}
+
+h1 {
+    font-size: 2em; /* Diminui o tamanho da fonte do título */
+}
+}
+
+/* Estilos para telas pequenas (smartphones) */
+@media (max-width: 768px) {
+.info-cards {
+    flex-direction: column; /* Cards ficam empilhados */
+    align-items: center;
+}
+
+form {
+    max-width: 100%; /* Formulário ocupa toda a largura da tela */
+}
+
+.map-container iframe {
+    height: 300px; /* Altura menor para o mapa em telas pequenas */
+}
+
+h1 {
+    font-size: 1.8em;
+}
+
+p {
+    max-width: 90%; /* Reduz a largura do texto */
+}
+
+.contact-us {
+    padding: 20px; /* Menos padding em telas pequenas */
+}
+
+.card {
+    width: 90%; /* Cartões ocupam quase toda a tela em smartphones */
+}
+
+.rodape {
+    padding: 32px;
+    border-top: 0.4px solid #DED2F8;
+}
+}

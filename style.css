@@ -1,0 +1,374 @@
+/* Estilos básicos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #DED2F8; /* cor de fundo similar à imagem */
+}
+
+section .header {
+    width: 100%;
+    height: 80vh;
+    background-color: #DED2F8;
+    position: relative;
+    overflow: hidden;
+}
+
+section .wave{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: url(image/wave.png);
+    background-size: 1000px 100px;
+}
+section .wave.wave1{
+    animation: animate 30s linear infinite;
+    z-index: 1000;
+    opacity: 1;
+    animation-delay: 0s;
+    bottom: 0;
+}
+section .wave.wave2{
+    animation: animate2 15s linear infinite;
+    z-index: 999;
+    opacity: 0.5;
+    animation-delay: -5s;
+    bottom: 10px;
+}
+section .wave.wave3{
+    animation: animate 30s linear infinite;
+    z-index: 998;
+    opacity: 0.2;
+    animation-delay: -2s;
+    bottom: 15;
+}
+section .wave.wave4{
+    animation: animate2 10s linear infinite;
+    z-index: 997;
+    opacity: 0.7;
+    animation-delay: 0s;
+    bottom: 20px;
+}
+@keyframes animate{
+    0%{
+        background-position-x: 0;
+    }
+    100%{
+        background-position-x: 1000px;
+    }
+}
+@keyframes animate2{
+    0%{
+        background-position-x: 0;
+    }
+    100%{
+        background-position-x: -1000px;
+    }
+}
+
+
+
+.header h1{
+    width: 100%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 50%;
+    font-size: 8vmin;
+    text-align: center;
+}
+.header p{
+    width: 100%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 60%;
+    font-size: 8vmin;
+    text-align: center;
+}
+
+
+
+.cabecalho-logo{
+    height: 70px;
+}
+
+.cabecalho-menu {
+    display: flex;
+    gap: 32px;
+}
+
+
+.cabecalho-menu-item {
+    text-decoration: none;
+    color: #56505C;
+    font-size: 18px;
+}
+
+.cabecalho-menu-item img {
+    font-size: 24px;
+    color: #000;
+    transition: color 0.3s;
+}
+
+.cabecalho {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 24px;
+}
+
+.contact {
+    text-align: center;
+    padding: 50px 0;
+    background-color: #DED2F8;
+}
+
+.contact h1 {
+    font-size: 46px;
+    color: #543C6B;
+}
+
+.contact p {
+    font-size: 18px;
+    color: #56505C;
+    margin-top: 10px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+p {
+    text-align: center;
+    color: #666;
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+.conteudo{
+  padding: 30px 35px;
+  margin-top: 50px;
+  text-align: justify;
+  line-height: 2em;
+  letter-spacing: 0.5px;
+}
+
+/*mensagem*/
+.message {
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 25px;
+}
+
+.message.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Estilos do formulário de contato */
+.contact-us {
+    padding: 10px;
+    background-color: transparent;
+    margin: 30px auto;
+    max-width: 800px;
+    text-align: center;
+    height: 400px; /* Aumenta a altura do contêiner do formulário */
+}
+
+form {
+    display: grid;
+    gap: 15px;
+    max-width: 90%;  /* O formulário ocupa toda a largura disponível */
+    margin: 0 auto;
+}
+
+form input, form textarea {
+    width: 80%;  /* Largura dos inputs é reduzida para 90% */
+    margin: 0 auto; /* Centraliza os inputs */
+    padding: 15px;
+    border-radius: 25px;
+    border: 1px solid #E8E6F4;
+    background-color: #E8E6F4;
+}
+
+
+form textarea {
+    height: 100px; /* Define uma altura fixa para a textarea */
+}
+
+button {
+    background-color: #BDB5EE;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    width: 83%; /* Largura do botão para corresponder ao input */
+    margin: 0 auto; /* Centraliza o botão */
+}
+
+button:hover {
+    background-color: #000000;
+    color: #BDB5EE;
+}
+
+/* Estilo dos Cards de informação */
+.info-cards {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os cards quebrem em telas menores */
+    justify-content: center;
+    gap: 20px;
+    margin: 50px auto;
+    padding: 30px;
+    max-width: 1000px;
+}
+
+.card {
+    background-color: #DED2F8;
+    color: #56505C;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%; /* Cards ocupam 100% da largura em telas menores */
+    max-width: 250px;
+    transition: transform 0.3s; /* Transição suave ao aplicar o efeito */
+}
+
+.card:hover {
+    transform: scale(1.05); /* Aumenta o card em 5% ao passar o mouse */
+}
+
+.card-content {
+    display: flex;
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+    margin-bottom: 15px; /* Espaço abaixo do conteúdo do card */
+}
+
+.card img {
+    width: 25px;
+    height: 25px;
+    margin-right: 10px; /* Espaço entre a imagem e o título */
+}
+
+.card h4 {
+    margin: 0; /* Remove a margem padrão do h4 */
+}
+
+.card p {
+    margin: 5px 0;
+    font-size: 1em;
+    color: #56505C;
+}
+
+
+
+/* Estilo para o Mapa Centralizado */
+.map-container {
+    display: flex;
+    justify-content: center;
+    margin: 30px auto;
+    padding: 0 10px;
+}
+
+.map-container iframe {
+    border: 0;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%; /* Mapa ocupa 100% da largura do container */
+    max-width: 900px; /* Limite máximo de 900px */
+    height: 450px; /* Altura constante para manter proporção */
+}
+
+/* Estilo do Rodapé */
+    .rodape {
+        padding: 32px;
+        background-color:  #DED2F8;
+    }
+
+    .rodape img{
+        height: 48px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .rodape p{
+        margin: 0 auto;
+        font-size: 12px;
+    }
+
+/* --- Responsividade --- */
+
+/* Estilos para telas médias (tablets) */
+@media (max-width: 1024px) {
+    .contact-us, .map-container {
+        max-width: 100%; /* Reduz a largura máxima */
+    }
+
+    h1 {
+        font-size: 2em; /* Diminui o tamanho da fonte do título */
+    }
+}
+
+/* Estilos para telas pequenas (smartphones) */
+@media (max-width: 768px) {
+    .info-cards {
+        flex-direction: column; /* Cards ficam empilhados */
+        align-items: center;
+    }
+
+    form {
+        max-width: 100%; /* Formulário ocupa toda a largura da tela */
+    }
+
+    .map-container iframe {
+        height: 300px; /* Altura menor para o mapa em telas pequenas */
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    p {
+        max-width: 90%; /* Reduz a largura do texto */
+    }
+
+    .contact-us {
+        padding: 20px; /* Menos padding em telas pequenas */
+    }
+
+    .card {
+        width: 90%; /* Cartões ocupam quase toda a tela em smartphones */
+    }
+
+    .rodape {
+        padding: 32px;
+        border-top: 0.4px solid #DED2F8;
+    }
+}
